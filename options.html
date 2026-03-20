@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>xyz-extension 设置</title>
+  <link rel="stylesheet" href="styles/options.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚙️ 设置</h1>
+    </header>
+    
+    <main>
+      <section class="settings-section">
+        <h2>🤖 AI 配置</h2>
+        <div class="form-group">
+          <label for="aiApiKey">API Key</label>
+          <input type="password" id="aiApiKey" placeholder="输入你的 AI API Key">
+          <small>支持 OpenAI、Claude 等兼容 API</small>
+        </div>
+        <div class="form-group">
+          <label for="aiEndpoint">API 端点</label>
+          <input type="text" id="aiEndpoint" placeholder="https://api.openai.com/v1/chat/completions">
+          <small>留空使用默认 OpenAI 端点</small>
+        </div>
+      </section>
+      
+      <section class="settings-section">
+        <h2>🎨 外观</h2>
+        <div class="form-group">
+          <label for="theme">主题</label>
+          <select id="theme">
+            <option value="light">浅色</option>
+            <option value="dark">深色</option>
+            <option value="auto">跟随系统</option>
+          </select>
+        </div>
+      </section>
+      
+      <section class="settings-section">
+        <h2>📦 数据管理</h2>
+        <div class="form-group">
+          <button id="clearData" class="btn danger">清除所有数据</button>
+        </div>
+      </section>
+      
+      <div class="actions">
+        <button id="saveSettings" class="btn primary">保存设置</button>
+      </div>
+    </main>
+  </div>
+  
+  <script src="js/options.js"></script>
+</body>
+</html>
